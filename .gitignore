@@ -1,0 +1,20 @@
+
+# Private configuration
+application-private.properties
+.env
+.env.*
+
+# Java / Maven
+target/
+*.class
+
+# IDE files
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

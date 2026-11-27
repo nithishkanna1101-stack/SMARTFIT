@@ -1,0 +1,27 @@
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+application-private.properties
+application-local.properties
+
+# Java / Maven
+target/
+*.class
+
+# Android / Gradle
+.gradle/
+build/
+local.properties
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

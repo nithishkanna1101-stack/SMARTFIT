@@ -1,0 +1,377 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMARTFIT | Athlete Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body premium-dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="index.html" class="dashboard-brand">
+            SMART<span>FIT.</span>
+        </a>
+
+        <p class="menu-title">YOUR SPACE</p>
+
+        <nav class="sidebar-menu">
+
+            <a href="dashboard.html" class="active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="#myActivities">
+                <span>◷</span> My Activities
+            </a>
+
+            <a href="#">
+                <span>⌁</span> Training
+            </a>
+
+            <a href="#">
+                <span>♛</span> Challenges
+            </a>
+
+            <a href="#">
+                <span>◎</span> Athletes
+            </a>
+
+            <a href="#">
+                <span>♡</span> Community
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>SMARTFIT ATHLETE</p>
+            <small>Train smarter. Go further.</small>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP HEADER -->
+        <header class="dashboard-header premium-header">
+
+            <div>
+                <p class="dashboard-overline">YOUR PERFORMANCE HUB</p>
+                <h2>Dashboard<span>.</span></h2>
+            </div>
+
+            <div class="profile">
+
+                <div class="avatar" id="userAvatar">U</div>
+
+                <span id="userNameShort">Athlete</span>
+
+                <button type="button" id="logoutButton" class="logout-btn">
+                    LOG OUT
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME HERO -->
+        <section class="welcome premium-welcome">
+
+            <div class="welcome-copy">
+
+                <p class="welcome-tag">WELCOME TO YOUR TRAINING SPACE</p>
+
+                <h1 id="welcomeTitle">
+                    Welcome back, Athlete!
+                </h1>
+
+                <p id="welcomeEmail"></p>
+
+                <p class="welcome-description">
+                    Every kilometre counts. Every workout matters.
+                    Make today stronger than yesterday.
+                </p>
+
+                <button
+                    type="button"
+                    onclick="startActivity()"
+                    class="start-activity-btn">
+
+                    + START ACTIVITY
+
+                </button>
+
+            </div>
+
+            <div class="welcome-decoration">
+                <span>01</span>
+                <p>MOVE<br>FORWARD.</p>
+            </div>
+
+        </section>
+
+
+        <!-- PERFORMANCE STATISTICS -->
+        <section class="stats premium-stats">
+
+            <!-- TOTAL DISTANCE -->
+            <article class="stat-card premium-stat-card">
+
+                <div class="stat-top">
+                    <p>TOTAL DISTANCE</p>
+                    <span>↗</span>
+                </div>
+
+                <h2 id="totalDistance">0.00 <span>km</span></h2>
+
+                <small>All recorded activities</small>
+
+            </article>
+
+
+            <!-- ACTIVITIES -->
+            <article class="stat-card premium-stat-card">
+
+                <div class="stat-top">
+                    <p>ACTIVITIES</p>
+                    <span>◷</span>
+                </div>
+
+                <h2 id="totalActivities">0</h2>
+
+                <small>Total workouts recorded</small>
+
+            </article>
+
+
+            <!-- TRAINING TIME -->
+            <article class="stat-card premium-stat-card">
+
+                <div class="stat-top">
+                    <p>TRAINING TIME</p>
+                    <span>⌚</span>
+                </div>
+
+                <h2 id="totalTrainingTime">0.0 <span>hrs</span></h2>
+
+                <small>Time spent moving</small>
+
+            </article>
+
+
+            <!-- CALORIES -->
+            <article class="stat-card premium-stat-card">
+
+                <div class="stat-top">
+                    <p>CALORIES</p>
+                    <span>♨</span>
+                </div>
+
+                <h2 id="totalCalories">--</h2>
+
+                <small>Not yet calculated</small>
+
+            </article>
+
+
+            <!-- BODY WEIGHT -->
+            <article class="stat-card premium-stat-card">
+
+                <div class="stat-top">
+                    <p>BODY WEIGHT</p>
+                    <span>⚖</span>
+                </div>
+
+                <h2 id="userWeight">-- <span>kg</span></h2>
+
+                <small>Your saved body weight</small>
+
+            </article>
+
+        </section>
+
+
+        <!-- ANALYTICS -->
+        <section class="dashboard-content premium-analytics">
+
+            <!-- WEEKLY CHART -->
+            <div class="panel premium-panel activity-panel">
+
+                <div class="panel-heading">
+
+                    <div>
+                        <p class="panel-overline">YOUR CONSISTENCY</p>
+
+                        <h2>Weekly Activity<span>.</span></h2>
+
+                        <p class="muted">
+                            Sample weekly distance visualization
+                        </p>
+                    </div>
+
+                    <span class="panel-icon">↗</span>
+
+                </div>
+
+
+                <div class="chart premium-chart">
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 45%"></div>
+                        <small>MON</small>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 75%"></div>
+                        <small>TUE</small>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 35%"></div>
+                        <small>WED</small>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 90%"></div>
+                        <small>THU</small>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 60%"></div>
+                        <small>FRI</small>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 100%"></div>
+                        <small>SAT</small>
+                    </div>
+
+                    <div class="chart-column">
+                        <div class="bar" style="height: 25%"></div>
+                        <small>SUN</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- MONTHLY GOAL -->
+            <div class="panel premium-panel goals-panel">
+
+                <p class="panel-overline">KEEP PUSHING</p>
+
+                <h2>Monthly Goal<span>.</span></h2>
+
+                <p class="muted">
+                    Illustrative running distance target
+                </p>
+
+                <div class="goal-number">
+                    <h1>125.6</h1>
+                    <span>/ 200 KM</span>
+                </div>
+
+                <div class="progress premium-progress">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p class="goal-completion">
+                    62.8% completed
+                </p>
+
+                <div class="goal-footer">
+                    <span>MONTHLY TARGET</span>
+                    <span>200 KM</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ACTIVITY HISTORY -->
+        <section
+            class="panel premium-panel recent-panel"
+            id="myActivities">
+
+            <div class="panel-heading">
+
+                <div>
+                    <p class="panel-overline">YOUR TRAINING HISTORY</p>
+
+                    <h2>Recent Activities<span>.</span></h2>
+
+                    <p class="muted">
+                        Your workouts saved in SMARTFIT
+                    </p>
+                </div>
+
+                <span class="activity-history-icon">◷</span>
+
+            </div>
+
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ACTIVITY</th>
+                            <th>DISTANCE</th>
+                            <th>DURATION</th>
+                            <th>DATE</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="activitiesTableBody">
+
+                        <tr>
+                            <td colspan="4">
+                                Loading your activities...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer premium-footer">
+
+            <span>SMARTFIT<span class="footer-orange">.</span></span>
+
+            <p>TRAIN SMARTER. GO FURTHER.</p>
+
+            <small>© 2026 SMARTFIT</small>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

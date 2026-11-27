@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SMARTFIT - Running Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body premium-dashboard">
+
+    <main class="dashboard-main tracker-main">
+
+        <header class="dashboard-header premium-header tracker-header">
+            <div>
+                <p class="dashboard-overline">SMARTFIT PERFORMANCE SYSTEM</p>
+                <h2>RUNNING <span>TRACKER</span></h2>
+                <p class="muted">Track every step. Improve every day.</p>
+            </div>
+
+            <a href="dashboard.html" class="tracker-back">
+                ← BACK TO DASHBOARD
+            </a>
+        </header>
+
+        <section class="premium-welcome tracker-welcome">
+            <div class="welcome-copy">
+                <p class="welcome-tag">YOUR NEXT CHALLENGE STARTS HERE</p>
+                <h1>MAKE EVERY<br>STEP COUNT.</h1>
+                <p class="welcome-description">
+                    Track your running performance with SMARTFIT GPS.
+                </p>
+            </div>
+        </section>
+
+        <!-- GPS STATUS -->
+
+        <section class="premium-panel tracker-gps-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <p class="panel-overline">LIVE CONNECTION</p>
+                    <h2>GPS <span>STATUS</span></h2>
+                </div>
+
+                <span class="panel-icon">◎</span>
+            </div>
+
+            <p id="gpsStatus" class="tracker-gps-status">
+                GPS not started
+            </p>
+
+            <p id="gpsCoordinates" class="muted">
+                Latitude: -- | Longitude: --
+            </p>
+
+        </section>
+
+        <!-- WORKOUT STATISTICS -->
+
+        <section class="premium-stats tracker-stats">
+
+            <div class="premium-stat-card">
+                <div class="stat-top">
+                    <p>DISTANCE</p>
+                    <span>↗</span>
+                </div>
+                <h2 id="distance">0.00 <span>km</span></h2>
+                <small>Total distance covered</small>
+            </div>
+
+            <div class="premium-stat-card">
+                <div class="stat-top">
+                    <p>DURATION</p>
+                    <span>◷</span>
+                </div>
+                <h2 id="duration">00:00:00</h2>
+                <small>Workout time</small>
+            </div>
+
+            <div class="premium-stat-card">
+                <div class="stat-top">
+                    <p>CURRENT PACE</p>
+                    <span>⌁</span>
+                </div>
+                <h2 id="pace">-- <span>min/km</span></h2>
+                <small>Running pace</small>
+            </div>
+
+            <div class="premium-stat-card">
+                <div class="stat-top">
+                    <p>AVERAGE SPEED</p>
+                    <span>⚡</span>
+                </div>
+                <h2 id="speed">0.0 <span>km/h</span></h2>
+                <small>Average speed</small>
+            </div>
+
+        </section>
+
+        <!-- WORKOUT CONTROLS -->
+
+        <section class="premium-panel tracker-controls">
+
+            <div class="panel-heading">
+                <div>
+                    <p class="panel-overline">WORKOUT MANAGEMENT</p>
+                    <h2>ACTIVITY <span>CONTROLS</span></h2>
+                </div>
+            </div>
+
+            <div class="tracker-buttons">
+
+                <button id="startButton" class="tracker-btn start-btn" type="button">
+                    ▶ START RUNNING
+                </button>
+
+                <button id="pauseButton" class="tracker-btn pause-btn" type="button" disabled>
+                    PAUSE
+                </button>
+
+                <button id="resumeButton" class="tracker-btn resume-btn" type="button" disabled>
+                    RESUME
+                </button>
+
+                <button id="finishButton" class="tracker-btn finish-btn" type="button" disabled>
+                    FINISH ACTIVITY
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- GPS MAP -->
+
+        <section class="premium-panel tracker-map-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <p class="panel-overline">LOCATION MONITORING</p>
+                    <h2>LIVE GPS <span>TRACKING</span></h2>
+                </div>
+            </div>
+
+            <div id="gpsMap" class="tracker-map">
+                <p>◎ GPS map will appear here</p>
+            </div>
+
+        </section>
+
+        <footer class="premium-footer">
+            <span>SMART<span class="footer-orange">FIT</span></span>
+            <small>EVERY STEP MAKES YOU STRONGER.</small>
+        </footer>
+
+    </main>
+
+    <script src="activity.js"></script>
+
+</body>
+</html>
